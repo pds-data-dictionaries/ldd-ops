@@ -21,6 +21,9 @@ which contains these child classes:
 | `Archive_Lifecycle_Status` | Archival review and release state |
 | `Validation_Assessment` | Validation tool results, including the information model version validated against |
 
+### Steward
+Sophia Conover
+
 # Documentation
 
 The User's Guide and detailed documentation for using this dictionary in
