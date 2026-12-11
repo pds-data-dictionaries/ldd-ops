@@ -22,7 +22,7 @@ which contains these child classes:
 | `Validation_Assessment` | Validation tool results, including the information model version validated against |
 
 ### Steward
-Sophia Conover
+Sophia Conover (@sophiaconover), Engineering Node (EN)
 
 # Documentation
 
